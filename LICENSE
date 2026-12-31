@@ -1,0 +1,49 @@
+Copyright (c) 2026 Kosten47. All rights reserved.
+
+END-USER LICENSE AGREEMENT FOR Divide Vortex (Skylanders SWAP Force mod menu)
+
+1. GRANT OF LICENSE
+Divide Vortex is licensed, not sold. You are granted a free, non-exclusive,
+non-transferable, revocable license to download, install and use Divide Vortex
+for personal, non-commercial purposes. You may show and use it in monetized
+content you create (live streams, YouTube videos and other digital content),
+provided you do not sell, paywall or bundle the software itself.
+
+2. RESTRICTIONS
+You may NOT:
+- Claim authorship, ownership or credit for creating Divide Vortex, or remove,
+  hide or alter the license, the credits or the in-game "DIVIDE VORTEX"
+  title.
+- Hex-edit, patch, rebrand, repackage or modify Divide Vortex to pass it off
+  as your own work or another project.
+- Sell, rent, paywall or bundle Divide Vortex (or a modified version) in paid
+  services, paid mod packs or paid recovery services.
+- Redistribute, re-upload, mirror or share ANY file of this release
+  (divide-vortex_mod.sprx, divide-vortex_menu.sprx, DivideVortexEbootTool.exe)
+  on other websites, Discord servers, file hosts or repositories without
+  explicit written permission.
+- Reverse engineer, decompile or disassemble the software, except where
+  applicable law expressly permits it.
+
+3. ATTRIBUTION (OPTIONAL)
+While not strictly required for casual use, if you feature Divide Vortex
+prominently in a video or stream, linking back to the official GitHub
+repository is appreciated.
+
+4. REQUIREMENTS
+You must own a legal copy of Skylanders SWAP Force (BLES01860). This release
+contains no game files; the EBOOT tool only patches your own copy of EBOOT.BIN.
+
+5. NO AFFILIATION
+Divide Vortex is not affiliated with, endorsed by or sponsored by Activision
+Publishing, Inc. or Sony Interactive Entertainment. All trademarks belong
+to their respective owners.
+
+6. TERMINATION
+This license terminates automatically if you breach any of its terms.
+Upon termination you must stop using Divide Vortex and delete all copies.
+
+7. DISCLAIMER OF WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DAMAGES
+ARISING FROM THE USE OF THIS SOFTWARE.
